@@ -67,11 +67,13 @@ Plataforma Full Stack para gerenciamento de atendimentos, com painel administrat
 
 ### Portfólio profissional
 
-Portfólio desenvolvido para apresentar minha experiência profissional, competências técnicas e projetos.
+Portfólio desenvolvido para apresentar minha experiência
+profissional, competências técnicas e projetos, contando
+também com um chat de atendimento integrado.
 
 **Tecnologias:** React, TypeScript e Vite.
 
-<!-- Adicionar o endereço público do portfólio aqui -->
+[Acessar portfólio](https://pedrohenrique-dev-pi.vercel.app/)
 
 ## Contato
 
